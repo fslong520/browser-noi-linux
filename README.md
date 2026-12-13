@@ -102,6 +102,11 @@ bash run.sh
 - 桌面截图：[screenshots/desktop.png](screenshots/desktop.png)
 - 串口自检关键行：[screenshots/serial-evidence.txt](screenshots/serial-evidence.txt)（`gcc 9.3.0`、`Python 3.8.10`、`HELLO-NOI-X64-OK`、`COMPILE-RUN-OK`、`9P-MOUNT-OK`）
 
+### 验证状态
+
+- **已实测通过**：x64 桌面（KVM + noVNC，见上方桌面截图与串口证据）与 i386 WebVM 终端（见 [screenshots/webvm-boot.png](screenshots/webvm-boot.png)，g++ 12 编译运行 + 持久化）均在本机跑通；`restore-libs.sh`、`trim-rootfs.sh`、`stop.sh`、`serve.mjs` 等脚本已分别做过功能验证。
+- **未端到端验证**：`build-iso.sh` 一键脚本**尚未在干净机器上从头跑通**（本机产物是分步手动验证的成果），`webvm/setup.sh` 同理未全流程验证；两者如在你的机器上失败，请按 [docs/PITFALLS.md](docs/PITFALLS.md) 里的步骤手工执行，或开 issue 反馈。
+
 ## 模式 B：纯浏览器版（WebVM / CheerpX，i386）
 
 ### 依赖
