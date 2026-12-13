@@ -1,0 +1,28 @@
+# 大文件 / 生成物：一律不入 git
+*.iso
+*.ext2
+*.squashfs
+*.img
+*.qcow2
+*.part
+
+# x64 运行时目录（日志、pid、证据、下载物）
+x64/work/
+x64/evidence/
+x64/hostshare/
+x64/novnc/
+
+# webvm 运行时目录（上游克隆、node_modules、构建产物、镜像）
+webvm/webvm/
+webvm/run/
+webvm/node_modules/
+webvm/.ext2-rootfs/
+images/
+rootfs/
+
+# 日志与编辑器
+*.log
+*.pid
+.DS_Store
+.idea/
+.vscode/

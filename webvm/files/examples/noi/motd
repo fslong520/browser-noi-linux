@@ -1,0 +1,17 @@
+Welcome to the NOI Linux terminal (WebVM / CheerpX, i386 Debian 12).
+
+  Compiler flags (NOI official):   g++ -O2 -std=gnu++14 -o hello hello.cpp
+  GCC 12 default is gnu++17; always pass -std=gnu++14 for NOI code.
+
+  Known limitation on i386: __int128 is NOT available (32-bit target),
+  gcc will reject it. Use long long instead.
+
+  Tools: gcc g++ gdb make python3 vim binutils diffutils time
+  Examples: ~/examples/noi/hello.cpp, ~/examples/noi/hello.py
+
+  NOTE: this page loads the CheerpX engine from
+  https://cxrtnc.leaningtech.com/ at runtime -- without internet access it
+  will not start. CheerpX is free for personal use; organisation or public
+  deployment requires a commercial licence.
+
+  su / sudo: root password is 'password'.

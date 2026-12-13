@@ -1,0 +1,15 @@
+[Unit]
+Description=Browser NOI Linux x64 KVM + noVNC stack (127.0.0.1:6080)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+# 本文件按绝对路径部署（把 /opt/browser-noi-linux 换成你的克隆目录）。
+# 必须以能访问 /dev/kvm 与本目录的用户运行；本服务不写 root 才能写的路径。
+ExecStart=/opt/browser-noi-linux/x64/run.sh
+ExecStop=/opt/browser-noi-linux/x64/stop.sh
+
+[Install]
+WantedBy=multi-user.target

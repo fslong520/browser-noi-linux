@@ -1,0 +1,9 @@
+# 关键行摘自 evidence/x64-serial.log（NOI Linux 2.0 x64 KVM 启动串口日志，2026-12-13）
+# 行号对应原日志；selftest 由 systemd 单元 noi-serial-selftest.service 在启动时执行
+1840:openvpn.service=== NOI-X64-SELFTEST START ===
+1848:gcc (Ubuntu 9.3.0-17ubuntu1~20.04) 9.3.0
+1850:Python 3.8.10
+1884:HELLO-NOI-X64-OK
+1885:COMPILE-RUN-OK
+1887:9P-MOUNT-OK
+1893:=== NOI-X64-SELFTEST END ===

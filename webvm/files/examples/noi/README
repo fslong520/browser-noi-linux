@@ -1,0 +1,41 @@
+# NOI Linux terminal — usage
+
+Shell prompt appears within a few seconds of opening the page.
+
+## Compile & run (C++)
+
+```sh
+cd ~/examples/noi
+g++ -O2 -std=gnu++14 -o hello hello.cpp
+echo "3 4" | ./hello        # -> 7
+```
+
+NOI official flag is `-std=gnu++14`. GCC 12 defaults to `gnu++17`, so always
+pass it explicitly.
+
+## Compile & run (Python)
+
+```sh
+cd ~/examples/noi
+echo "3 4" | python3 hello.py   # -> 7
+```
+
+## i386 limitation
+
+`__int128` is unavailable on this 32-bit target — gcc rejects it. Use
+`long long` (64-bit) instead.
+
+## Network / licence (read this before deploying)
+
+- The page loads the CheerpX engine at runtime from
+  `https://cxrtnc.leaningtech.com/<version>/cx.esm.js`. **Without outbound
+  internet access the terminal will not start.**
+- CheerpX is free for personal use; **organisation / public deployment needs a
+  commercial licence from Leaning Technologies** (see the WebVM README).
+
+## Tools available
+
+gcc, g++, gdb, make, binutils (ld/objdump/strip), python3, vim, diffutils, time.
+
+apt/network inside the image is intentionally disabled: this image is for
+offline judging-style work.
