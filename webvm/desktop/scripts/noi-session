@@ -1,0 +1,6 @@
+#!/bin/sh
+# lightdm 会话：NOI 壁纸（xwallpaper）+ 自检终端 + openbox（i3 会清掉 root 壁纸，故不用）
+/usr/bin/xsetroot -solid "#0b1a2b"
+/usr/bin/xwallpaper --zoom /usr/share/backgrounds/noi-wallpaper.png
+/usr/bin/xterm -geometry 120x35+40+60 -e /usr/local/bin/noi-selftest.sh &
+exec /usr/bin/openbox

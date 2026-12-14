@@ -88,3 +88,11 @@
 
 - **现象**：`/dev/null` 等设备节点是 tar 导出时按宿主用户建的，容器内不可用；`/etc/shadow` 权限不对。
 - **修复**：`webvm/files/build-ext2.sh` 第 3 步在 root 容器里 `mknod` 七个标准设备节点、`chown -R 0:0` 系统目录、`chmod 640 etc/shadow`，再 `mke2fs -d` 打包，最后 `e2fsck -fn` 校验。
+
+## WebVM 桌面（Alpine + Xorg）三坑
+
+- **feh 崩 X**：CheerpX 下 `feh --bg-fill` 会让 X 崩溃、lightdm 会话反复重启（画面停在纯色）。
+  用 `xwallpaper --zoom` 替代。
+- **i3 清壁纸**：i3 启动后 root pixmap 被重置为黑；用 openbox 做 WM。
+- **冷启动慢**：首次打开 `alpine.html` 要 2–3 分钟才出桌面，黑屏/控制台阶段不要急着重开；
+  浏览器 IndexedDB 缓存后二次启动会快。

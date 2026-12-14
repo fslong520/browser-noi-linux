@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=NOI Desktop
+Comment=NOI Alpine desktop (i3 + wallpaper + terminal)
+Exec=/usr/local/bin/noi-session
+Type=Application

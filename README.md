@@ -7,6 +7,16 @@
 
 ![NOI Linux 2.0 桌面（x64 KVM + noVNC）](screenshots/desktop.png)
 
+## 浏览器桌面版（WebVM GUI，Alpine i386）
+
+纯浏览器里带壁纸 + 终端窗口的 NOI 风格桌面（Xorg + lightdm + openbox + xterm，
+gcc/g++/python3/gdb/vim/make，NOI 官方壁纸），无需 KVM。
+
+- 构建与接线：[`webvm/desktop/README.md`](webvm/desktop/README.md)
+- 截图：`screenshots/webvm-desktop.png`
+- 实测：`http://127.0.0.1:8082/alpine.html` 冷启动约 2–3 分钟，桌面出现后终端自动跑
+  `gcc/g++/python3` 版本与一次 `hello.cpp` 编译运行（输出 `7`）。
+
 ## 两种模式对比
 
 | | 模式 A：x64 桌面版 | 模式 B：纯浏览器版 |
